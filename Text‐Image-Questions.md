@@ -8,4 +8,4 @@
 8. Commit changes 
 9. Now go to the event folder and upload the rest of the image files 
 10. To get the RAW link to the image, follow the template: 
->>https://raw.githubusercontent.com/nusteli/libbiequiz/main/answer-images/FOLDERNAME/FILENAME.EXT
+>https://raw.githubusercontent.com/nusteli/libbiequiz/main/answer-images/FOLDERNAME/FILENAME.EXT
