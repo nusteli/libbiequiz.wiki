@@ -1,5 +1,3 @@
-Open the repo in browser (where you are right now!)
-
 1. Click images/ folder 
 2. Click Add file → Upload files
 3. Drag image(s) in
