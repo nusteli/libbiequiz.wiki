@@ -1,3 +1,8 @@
+# Background
+These questions have images in the QUESTION portion.
+
+
+# Steps
 1. Click images/ folder 
 2. Click Add file → Upload files
 3. Drag image(s) in
