@@ -1,6 +1,5 @@
 # Background
 These questions have images in the QUESTION portion.
-![image of quiz panel](https://github.com/nusteli/libbiequiz/blob/d6e6126cb730f2abf121fdda5fd793dc6ff89ffa/wiki/sample.png)
 
 # Steps
 1. Click images/ folder 
